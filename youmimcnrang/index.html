@@ -1,0 +1,969 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>优蜜mcn_优蜜mcn达人孵化与品牌直播带货服务_优蜜mcn短视频内容营销机构</title>
+<meta name="description" content="优蜜mcn是专注达人孵化、品牌直播带货与短视频内容营销的机构，提供主播招募、账号运营、选品供应链与投放服务，助力品牌与创作者共赢增长。">
+<meta name="keywords" content="优蜜mcn,达人孵化,直播带货,短视频营销,品牌推广,主播招募">
+<meta name="author" content="优蜜mcn">
+<meta property="og:title" content="优蜜mcn_优蜜mcn达人孵化与品牌直播带货服务">
+<meta property="og:description" content="优蜜mcn专注达人孵化、品牌直播带货与短视频内容营销，提供主播招募、账号运营、选品供应链与投放服务。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.youmi-mcn.example/">
+<style>
+:root{
+  --brand:#E8457A;
+  --brand-deep:#B72B5C;
+  --brand-soft:#FDE8EF;
+  --accent:#2F6FED;
+  --accent-soft:#E8F0FE;
+  --ink:#1D2330;
+  --ink-2:#4A5263;
+  --ink-3:#7C8598;
+  --line:#E4E7EE;
+  --bg:#FFFFFF;
+  --bg-2:#F6F7FB;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(29,35,48,.08);
+  --shadow-lg:0 18px 48px rgba(29,35,48,.14);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+button{font-family:inherit;cursor:pointer;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+::selection{background:var(--brand-soft);color:var(--brand-deep);}
+.wrap{width:min(1160px,92vw);margin:0 auto;}
+.skip-link{
+  position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;
+  padding:.7rem 1.1rem;z-index:999;border-radius:0 0 10px 0;
+}
+.skip-link:focus{left:0;}
+
+/* ============ Header ============ */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding:.75rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.22rem;letter-spacing:.02em;
+  color:var(--brand-deep);
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(232,69,122,.35);
+}
+.nav-toggle{
+  display:none;background:var(--bg-2);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;font-size:1.1rem;line-height:1;color:var(--ink);
+}
+.main-nav ul{
+  display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap;
+}
+.main-nav a{
+  display:block;padding:.5rem .8rem;border-radius:10px;
+  font-size:.95rem;color:var(--ink-2);font-weight:500;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);}
+.main-nav a.active{background:var(--ink);color:#fff;}
+
+.hero-search{
+  display:flex;align-items:center;gap:.4rem;
+  background:var(--bg-2);border:1px solid var(--line);border-radius:999px;
+  padding:.3rem .4rem .3rem .9rem;
+}
+.hero-search input{
+  border:0;background:transparent;font-size:.9rem;color:var(--ink);
+  padding:.35rem .2rem;width:9.5rem;outline:none;
+}
+.hero-search input::placeholder{color:var(--ink-3);}
+.hero-search button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.4rem .85rem;font-size:.86rem;font-weight:600;
+  transition:background .2s,transform .15s;
+}
+.hero-search button:hover{background:var(--brand-deep);transform:translateY(-1px);}
+
+/* ============ Hero ============ */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1100px 460px at 88% -12%,rgba(232,69,122,.16),transparent 62%),
+    radial-gradient(900px 420px at 4% 108%,rgba(47,111,237,.14),transparent 60%),
+    linear-gradient(180deg,#FFFFFF 0%,#FBFAFE 100%);
+  padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2.2rem,5vw,4rem);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.6rem,4vw,3rem);align-items:center;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:var(--brand-soft);color:var(--brand-deep);
+  font-size:.82rem;font-weight:700;letter-spacing:.06em;
+  padding:.35rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{
+  font-size:clamp(1.85rem,4.2vw,2.9rem);
+  line-height:1.28;margin:0 0 1rem;letter-spacing:.01em;
+}
+.hero h1 em{
+  font-style:normal;color:var(--brand-deep);
+  background:linear-gradient(180deg,transparent 62%,rgba(232,69,122,.22) 62%);
+}
+.hero p.lead{
+  font-size:clamp(1rem,1.5vw,1.1rem);color:var(--ink-2);margin:0 0 1.6rem;max-width:56ch;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.8rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.75rem 1.4rem;border-radius:999px;font-weight:700;font-size:.98rem;
+  border:1px solid transparent;transition:transform .18s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-deep));color:#fff;box-shadow:0 10px 24px rgba(183,43,92,.28);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(183,43,92,.34);}
+.btn-ghost{background:#fff;color:var(--ink);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-deep);transform:translateY(-2px);}
+.hero-stats{display:flex;flex-wrap:wrap;gap:clamp(1.2rem,3vw,2.4rem);list-style:none;padding:0;margin:0;}
+.hero-stats strong{display:block;font-size:1.5rem;color:var(--brand-deep);line-height:1.2;}
+.hero-stats span{font-size:.85rem;color:var(--ink-3);}
+.hero-visual{position:relative;}
+.hero-visual figure{margin:0;border-radius:24px;overflow:hidden;box-shadow:var(--shadow-lg);}
+.hero-visual img{aspect-ratio:16/11;object-fit:cover;width:100%;}
+.floating-card{
+  position:absolute;background:rgba(255,255,255,.96);border:1px solid var(--line);
+  border-radius:14px;padding:.7rem .9rem;box-shadow:var(--shadow);
+  font-size:.82rem;color:var(--ink-2);
+}
+.floating-card strong{display:block;color:var(--ink);font-size:.95rem;}
+.fc-1{left:-6%;bottom:12%;animation:float 5s ease-in-out infinite;}
+.fc-2{right:-4%;top:8%;animation:float 6s ease-in-out infinite .8s;}
+@keyframes float{0%,100%{transform:translateY(0);}50%{transform:translateY(-8px);}}
+
+/* ============ Section base ============ */
+.section{padding:clamp(2.6rem,5vw,4.2rem) 0;}
+.section-alt{background:var(--bg-2);}
+.sec-head{max-width:70ch;margin-bottom:clamp(1.4rem,3vw,2.2rem);}
+.sec-head .kicker{
+  display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:.14em;
+  color:var(--brand-deep);text-transform:uppercase;margin-bottom:.5rem;
+}
+.sec-head h2{font-size:clamp(1.5rem,3vw,2.15rem);margin:0 0 .6rem;line-height:1.35;}
+.sec-head p{margin:0;color:var(--ink-2);}
+h3{font-size:1.15rem;margin:0 0 .5rem;line-height:1.45;}
+p{margin:0 0 1rem;}
+
+/* ============ Card grid ============ */
+.grid{display:grid;gap:clamp(1rem,2.2vw,1.6rem);}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-4{grid-template-columns:repeat(4,1fr);}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:rgba(232,69,122,.35);}
+.card .icon{
+  width:46px;height:46px;border-radius:13px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-deep);font-size:1.3rem;margin-bottom:.9rem;
+}
+.card p{color:var(--ink-2);font-size:.95rem;margin-bottom:.8rem;}
+.card .tag-link{margin-top:auto;font-size:.88rem;font-weight:700;color:var(--brand-deep);}
+.card .tag-link:hover{text-decoration:underline;}
+
+/* ============ Filter tabs ============ */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem;align-items:center;}
+.filter-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.45rem 1rem;font-size:.9rem;font-weight:600;
+  transition:all .2s;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand-deep);}
+.filter-btn[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink);}
+.filter-count{font-size:.85rem;color:var(--ink-3);margin-left:auto;}
+
+/* ============ Creator cards ============ */
+.creator{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .22s,box-shadow .22s;display:flex;flex-direction:column;
+}
+.creator:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+.creator img{aspect-ratio:4/3;object-fit:cover;width:100%;background:var(--bg-2);}
+.creator-body{padding:1.1rem 1.2rem 1.2rem;display:flex;flex-direction:column;flex:1;}
+.creator-meta{font-size:.82rem;color:var(--ink-3);margin-bottom:.35rem;}
+.creator-body p{font-size:.93rem;color:var(--ink-2);}
+.creator-actions{display:flex;align-items:center;gap:.6rem;margin-top:auto;padding-top:.6rem;}
+.like-btn,.fav-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.38rem .85rem;font-size:.85rem;color:var(--ink-2);font-weight:600;
+  display:inline-flex;align-items:center;gap:.35rem;transition:all .2s;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--brand);color:var(--brand-deep);}
+.like-btn[aria-pressed="true"]{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep);}
+.fav-btn[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);}
+.creator-tag{
+  font-size:.76rem;font-weight:700;color:var(--brand-deep);
+  background:var(--brand-soft);border-radius:6px;padding:.15rem .5rem;margin-left:auto;
+}
+
+/* ============ Process ============ */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;counter-reset:step;}
+.step{
+  position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem 1.3rem 1.3rem;
+}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  position:absolute;top:-14px;left:1.2rem;background:var(--ink);color:#fff;
+  font-size:.78rem;font-weight:800;padding:.2rem .55rem;border-radius:8px;letter-spacing:.05em;
+}
+.step h3{font-size:1.05rem;margin-top:.4rem;}
+.step p{font-size:.92rem;color:var(--ink-2);margin:0;}
+
+/* ============ Split / about ============ */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;}
+.split figure{margin:0;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);}
+.split img{aspect-ratio:5/4;object-fit:cover;}
+.checks{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.7rem;}
+.checks li{padding-left:1.9rem;position:relative;color:var(--ink-2);font-size:.96rem;}
+.checks li::before{
+  content:"✓";position:absolute;left:0;top:.02em;width:1.35rem;height:1.35rem;
+  border-radius:50%;background:var(--brand-soft);color:var(--brand-deep);
+  display:grid;place-items:center;font-size:.78rem;font-weight:800;
+}
+
+/* ============ Filtered content + search ============ */
+.news-tools{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem;}
+.news-tools input{
+  flex:1 1 16rem;min-width:0;border:1px solid var(--line);border-radius:999px;
+  padding:.62rem 1rem;font-size:.93rem;background:#fff;color:var(--ink);outline:none;
+  transition:border-color .2s,box-shadow .2s;
+}
+.news-tools input:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(47,111,237,.16);}
+.news-list{list-style:none;margin:0;padding:0;display:grid;gap:1rem;}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.1rem 1.25rem;
+  display:flex;gap:1rem;align-items:flex-start;transition:border-color .2s,box-shadow .2s,transform .2s;
+}
+.news-item:hover{border-color:rgba(47,111,237,.4);box-shadow:var(--shadow);transform:translateY(-2px);}
+.news-date{
+  flex:0 0 auto;background:var(--bg-2);border-radius:10px;padding:.45rem .7rem;
+  text-align:center;font-weight:800;color:var(--brand-deep);font-size:.85rem;line-height:1.3;
+}
+.news-date span{display:block;font-size:.7rem;color:var(--ink-3);font-weight:600;}
+.news-item h3{font-size:1.02rem;margin-bottom:.25rem;}
+.news-item p{font-size:.92rem;color:var(--ink-2);margin:0;}
+.empty-tip{
+  display:none;text-align:center;color:var(--ink-3);font-size:.94rem;
+  padding:1.6rem;border:1px dashed var(--line);border-radius:14px;background:#fff;
+}
+.empty-tip.show{display:block;}
+
+/* ============ FAQ ============ */
+.faq{display:grid;gap:.8rem;}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:0 1.15rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.faq details[open]{border-color:rgba(232,69,122,.4);box-shadow:var(--shadow);}
+.faq summary{
+  cursor:pointer;font-weight:700;font-size:1rem;padding:1rem 0;
+  list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{
+  content:"＋";flex:0 0 auto;color:var(--brand-deep);font-weight:800;font-size:1rem;
+  transition:transform .2s;
+}
+.faq details[open] summary::after{content:"－";}
+.faq .faq-body{padding:0 0 1rem;color:var(--ink-2);font-size:.95rem;}
+
+/* ============ CTA ============ */
+.cta{
+  border-radius:24px;padding:clamp(1.8rem,4vw,3rem);
+  background:linear-gradient(135deg,#B72B5C 0%,#E8457A 45%,#5A55D6 100%);
+  color:#fff;position:relative;overflow:hidden;
+}
+.cta::after{
+  content:"";position:absolute;inset:auto -60px -80px auto;width:280px;height:280px;
+  border-radius:50%;background:rgba(255,255,255,.12);
+}
+.cta h2{color:#fff;font-size:clamp(1.45rem,3vw,2.1rem);margin:0 0 .7rem;}
+.cta p{color:rgba(255,255,255,.9);max-width:58ch;margin-bottom:1.5rem;}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.8rem;position:relative;z-index:1;}
+.cta .btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.45);}
+.cta .btn-ghost:hover{background:rgba(255,255,255,.24);color:#fff;border-color:#fff;}
+.cta .btn-primary{background:#fff;color:var(--brand-deep);box-shadow:0 10px 24px rgba(0,0,0,.18);}
+.cta .btn-primary:hover{background:#fff;color:var(--brand-deep);}
+
+/* ============ Footer ============ */
+.site-footer{background:#F3F4F9;border-top:1px solid var(--line);padding:clamp(2.2rem,4vw,3.2rem) 0 1.4rem;margin-top:2rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:clamp(1.2rem,3vw,2.2rem);}
+.footer-grid h4{font-size:.95rem;margin:0 0 .8rem;color:var(--ink);}
+.footer-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem;}
+.footer-grid a{font-size:.9rem;color:var(--ink-2);}
+.footer-grid a:hover{color:var(--brand-deep);text-decoration:underline;}
+.footer-brand p{font-size:.9rem;color:var(--ink-2);max-width:38ch;}
+.footer-bottom{
+  margin-top:2rem;padding-top:1.1rem;border-top:1px solid var(--line);
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;
+  font-size:.84rem;color:var(--ink-3);
+}
+.footer-links{display:flex;flex-wrap:wrap;gap:1rem;}
+
+/* ============ Back to top + Toast ============ */
+#backTop{
+  position:fixed;right:1.1rem;bottom:1.3rem;z-index:120;
+  width:48px;height:48px;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--brand-deep);font-size:1.1rem;font-weight:800;
+  box-shadow:var(--shadow);opacity:0;visibility:hidden;transform:translateY(10px);
+  transition:opacity .25s,transform .25s,visibility .25s;
+}
+#backTop.show{opacity:1;visibility:visible;transform:translateY(0);}
+#backTop:hover{background:var(--brand-soft);}
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;z-index:200;opacity:0;visibility:hidden;
+  transition:opacity .25s,transform .25s,visibility .25s;box-shadow:var(--shadow-lg);
+}
+#toast.show{opacity:1;visibility:visible;transform:translate(-50%,0);}
+
+/* ============ Responsive ============ */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-visual{order:-1;}
+  .fc-1{left:2%;bottom:6%;}
+  .fc-2{right:2%;top:6%;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;justify-content:center;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);padding:.8rem 1rem 1rem;
+    display:none;
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:.2rem;}
+  .main-nav a{padding:.7rem .8rem;}
+  .header-right{display:flex;align-items:center;gap:.5rem;}
+  .hero-search{order:3;width:100%;margin-top:.7rem;}
+  .hero-search input{width:100%;}
+  .header-inner{flex-wrap:wrap;position:relative;}
+  .grid-3{grid-template-columns:1fr;}
+  .grid-4{grid-template-columns:1fr;}
+  .steps{grid-template-columns:1fr;}
+  .split{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr;}
+  .filter-count{margin-left:0;flex-basis:100%;}
+  .news-item{flex-direction:column;gap:.6rem;}
+  .news-date{display:flex;gap:.5rem;align-items:baseline;}
+  .news-date span{display:inline;}
+}
+@media (max-width:420px){
+  .hero-stats{gap:1rem;}
+  .btn{padding:.7rem 1.1rem;font-size:.92rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="优蜜mcn 首页">
+      <span class="logo-mark" aria-hidden="true">优</span>
+      <span>优蜜mcn</span>
+    </a>
+
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航菜单">☰</button>
+
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#services" class="active">核心服务</a></li>
+        <li><a href="#creators">达人矩阵</a></li>
+        <li><a href="#process">合作流程</a></li>
+        <li><a href="#about">机构实力</a></li>
+        <li><a href="#news">行业动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+
+    <form class="hero-search" id="searchForm" role="search" aria-label="站内搜索">
+      <input type="search" id="searchInput" placeholder="搜索服务或动态" aria-label="搜索关键词">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="main">
+  <!-- ============ Hero ============ -->
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">达人孵化 · 直播带货 · 内容营销</span>
+        <h1>优蜜mcn：让每一位创作者被看见，让每一个品牌被记住</h1>
+        <p class="lead">优蜜mcn是一家深耕短视频与直播生态的内容营销机构，围绕达人孵化、账号运营、选品供应链与广告投放提供一体化服务，帮助品牌找到合适的内容表达方式，也帮助创作者把热爱变成可持续的事业。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#services">了解核心服务</a>
+          <a class="btn btn-ghost" href="#creators">查看达人矩阵</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>1200+</strong><span>签约合作创作者</span></li>
+          <li><strong>38</strong><span>覆盖内容垂类</span></li>
+          <li><strong>2.6亿</strong><span>矩阵内容月曝光</span></li>
+          <li><strong>92%</strong><span>客户年度续约率</span></li>
+        </ul>
+      </div>
+      <div class="hero-visual">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1598550476439-6847785fcea6?auto=format&fit=crop&w=1200&q=80" alt="优蜜mcn直播间内创作者正在向观众介绍美妆产品" loading="eager" width="1200" height="825">
+        </figure>
+        <div class="floating-card fc-1"><strong>直播转化提升方案</strong>选品 · 话术 · 节奏全链路打磨</div>
+        <div class="floating-card fc-2"><strong>达人孵化营</strong>30 天从零到稳定开播</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Services ============ -->
+  <section class="section" id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Core Services</span>
+        <h2>优蜜mcn的四大核心服务板块</h2>
+        <p>从内容策划到商业变现，优蜜mcn用标准化流程与数据方法，把分散的灵感整合为可复制的增长能力。</p>
+      </div>
+
+      <div class="grid grid-4">
+        <article class="card">
+          <div class="icon" aria-hidden="true">🎬</div>
+          <h3>达人孵化与签约</h3>
+          <p>面向个人创作者开放招募，提供定位梳理、人设打磨、脚本训练与账号冷启动陪跑，帮助新人在内容平台快速找到差异化表达。</p>
+          <span class="tag-link">面向创作者</span>
+        </article>
+
+        <article class="card">
+          <div class="icon" aria-hidden="true">🛍️</div>
+          <h3>品牌直播带货</h3>
+          <p>整合自播与达播资源，完成选品组合、场次排期、直播脚本、流量投放与复盘，为品牌方搭建稳定可控的成交通道。</p>
+          <span class="tag-link">面向品牌方</span>
+        </article>
+
+        <article class="card">
+          <div class="icon" aria-hidden="true">✂️</div>
+          <h3>短视频内容营销</h3>
+          <p>以内容策略为核心，输出种草短片、场景化测评与品牌故事片，配合多渠道分发与数据回流，提升内容资产的复用效率。</p>
+          <span class="tag-link">内容资产</span>
+        </article>
+
+        <article class="card">
+          <div class="icon" aria-hidden="true">📈</div>
+          <h3>账号代运营与数据复盘</h3>
+          <p>承接账号日常运营，负责选题排期、评论维护、数据看板搭建与周期性复盘，让每一次内容投入都有清晰归因。</p>
+          <span class="tag-link">长期合作</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Creators ============ -->
+  <section class="section section-alt" id="creators">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Creator Matrix</span>
+        <h2>达人矩阵：覆盖垂类与内容风格的多元组合</h2>
+        <p>优蜜mcn的达人矩阵按内容垂类和气质风格分层管理，品牌方可按预算与目标人群灵活组合，点击标签可筛选查看对应的创作者类型。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="按垂类筛选达人">
+        <button class="filter-btn" data-filter="all" aria-pressed="true">全部</button>
+        <button class="filter-btn" data-filter="美妆" aria-pressed="false">美妆护肤</button>
+        <button class="filter-btn" data-filter="美食" aria-pressed="false">美食生活</button>
+        <button class="filter-btn" data-filter="穿搭" aria-pressed="false">时尚穿搭</button>
+        <button class="filter-btn" data-filter="母婴" aria-pressed="false">母婴亲子</button>
+        <span class="filter-count" id="creatorCount">当前显示 4 位创作者</span>
+      </div>
+
+      <div class="grid grid-4" id="creatorGrid">
+        <article class="creator" data-cat="美妆">
+          <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=800&q=80" alt="美妆博主在化妆台前试色，属于优蜜mcn美妆垂类达人" loading="lazy" width="800" height="600">
+          <div class="creator-body">
+            <div class="creator-meta">美妆护肤 · 内容风格：专业测评</div>
+            <h3>林知夏｜成分党测评</h3>
+            <p>擅长成分解析与长期使用反馈，单条测评视频平均完播率保持在同类内容前列，适合新品教育期种草。</p>
+            <div class="creator-actions">
+              <button class="like-btn" type="button" aria-pressed="false" data-likes="286">♥ <span>286</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <span class="creator-tag">美妆</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="creator" data-cat="美食">
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=80" alt="优蜜mcn美食垂类达人在厨房拍摄家常菜制作过程" loading="lazy" width="800" height="600">
+          <div class="creator-body">
+            <div class="creator-meta">美食生活 · 内容风格：烟火日常</div>
+            <h3>周闵行｜一人食小厨房</h3>
+            <p>以居家复刻城市味道为主线，镜头语言亲和，适配调味品、小家电与生鲜品类的场景化植入。</p>
+            <div class="creator-actions">
+              <button class="like-btn" type="button" aria-pressed="false" data-likes="412">♥ <span>412</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <span class="creator-tag">美食</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="creator" data-cat="穿搭">
+          <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=800&q=80" alt="时尚穿搭达人在街拍场景中展示通勤服装搭配" loading="lazy" width="800" height="600">
+          <div class="creator-body">
+            <div class="creator-meta">时尚穿搭 · 内容风格：通勤实穿</div>
+            <h3>苏清予｜一衣多穿提案</h3>
+            <p>聚焦通勤与轻社交场景，擅长用单品重组打造高复用度内容，适合服饰品牌做季节上新预热。</p>
+            <div class="creator-actions">
+              <button class="like-btn" type="button" aria-pressed="false" data-likes="351">♥ <span>351</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <span class="creator-tag">穿搭</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="creator" data-cat="母婴">
+          <img src="https://images.unsplash.com/photo-1519689680058-324335c77eba?auto=format&fit=crop&w=800&q=80" alt="母婴亲子和育儿达人在室内陪孩子阅读绘本" loading="lazy" width="800" height="600">
+          <div class="creator-body">
+            <div class="creator-meta">母婴亲子 · 内容风格：真实陪伴</div>
+            <h3>何雨桐｜成长记录式育儿</h3>
+            <p>坚持长期陪伴式记录，内容真实细腻，粉丝信任度高，适配方奶粉、营养品与亲子用品类的深度种草。</p>
+            <div class="creator-actions">
+              <button class="like-btn" type="button" aria-pressed="false" data-likes="508">♥ <span>508</span></button>
+              <button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+              <span class="creator-tag">母婴</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Process ============ -->
+  <section class="section" id="process">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">How We Work</span>
+        <h2>优蜜mcn的合作流程：四步走完一次完整投放</h2>
+        <p>我们把复杂的项目拆解为清晰的可执行阶段，每个阶段都有明确的交付物与时间节点，方便品牌方随时了解进度。</p>
+      </div>
+
+      <div class="steps">
+        <article class="step">
+          <h3>需求诊断</h3>
+          <p>了解品牌阶段目标、目标人群与预算区间，梳理现有内容资产，输出初步策略方向与合作可行性评估。</p>
+        </article>
+        <article class="step">
+          <h3>方案与选人</h3>
+          <p>基于策略匹配达人组合，给出内容形式、场次排期、选品结构与预期效果的完整提案，确认后进入签约。</p>
+        </article>
+        <article class="step">
+          <h3>内容制作与投放</h3>
+          <p>脚本审核、拍摄执行、直播彩排与流量投放同步推进，优蜜mcn项目组全程跟进并做实时数据监测。</p>
+        </article>
+        <article class="step">
+          <h3>复盘与迭代</h3>
+          <p>投放结束后输出数据复盘报告，拆解内容表现与转化路径，沉淀可复用的经验，为下一轮投放提供依据。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ About ============ -->
+  <section class="section section-alt" id="about">
+    <div class="wrap split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=1000&q=80" alt="优蜜mcn团队在会议室讨论直播脚本与内容排期" loading="lazy" width="1000" height="800">
+      </figure>
+      <div>
+        <span class="kicker">About YouMi MCN</span>
+        <h2>优蜜mcn：把内容能力沉淀成可依赖的合作关系</h2>
+        <p>优蜜mcn成立于内容生态快速变化的阶段，团队由内容策划、运营、直播、供应链与数据分析人员组成。我们相信，好的内容营销不是一次性的曝光堆砌，而是围绕人、货、场的持续打磨。</p>
+        <p>在达人侧，优蜜mcn提供的不只是流量资源的对接，还包括长期的成长路径设计；在品牌侧，我们关注的是每一次投放能否留下可复用的内容资产与人群沉淀。这种双向的经营思路，让合作更稳定，也更值得长期信任。</p>
+        <ul class="checks">
+          <li>项目制服务，专属对接人全程跟进的沟通机制</li>
+          <li>标准化选品与质检流程，降低品牌合作过程中的不确定性</li>
+          <li>数据看板实时同步，内容表现与转化路径清晰可查</li>
+          <li>覆盖短视频、直播与图文的多形态内容生产能力</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ News ============ -->
+  <section class="section" id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Industry Insights</span>
+        <h2>行业动态与内容观察</h2>
+        <p>内容平台的节奏变化很快，优蜜mcn持续跟踪一线案例与平台规则，把观察整理成对品牌方和创作者都有参考价值的短评。</p>
+      </div>
+
+      <div class="news-tools">
+        <input type="search" id="newsSearch" placeholder="搜索动态关键词，如：直播、选品、达人" aria-label="筛选行业动态">
+      </div>
+
+      <ul class="news-list" id="newsList">
+        <li class="news-item">
+          <div class="news-date">12月<span>2026</span></div>
+          <div>
+            <h3>直播电商进入精细化运营阶段，选品结构比流量更值得研究</h3>
+            <p>近期多项行业观察显示，单纯依赖流量投放的直播间边际效果正在下降，而围绕人群画像做选品分层的团队保持稳定增长。优蜜mcn在服务案例中发现，合理的品类组合与货品梯队往往能带来更高的复购表现。</p>
+          </div>
+        </li>
+        <li class="news-item">
+          <div class="news-date">11月<span>2026</span></div>
+          <div>
+            <h3>短视频达人孵化关注长期陪伴，新人冷启动周期缩短</h3>
+            <p>越来越多机构开始重视孵化过程中的内容方法论沉淀，而非短期数据冲刺。优蜜mcn的达人孵化营通过脚本训练与节奏打磨，帮助新人在内容定位、镜头表达与粉丝沟通上形成自己的稳定风格，冷启动周期明显缩短。</p>
+          </div>
+        </li>
+        <li class="news-item">
+          <div class="news-date">10月<span>2026</span></div>
+          <div>
+            <h3>品牌种草内容回归真实感，场景化表达成为主流选择</h3>
+            <p>用户对硬广表达的耐受度持续降低，生活化的场景内容更容易获得信任。优蜜mcn的内容策划团队正将更多资源投入到真实使用场景与长期跟踪记录中，让品牌信息在自然语境里被理解。</p>
+          </div>
+        </li>
+        <li class="news-item">
+          <div class="news-date">09月<span>2026</span></div>
+          <div>
+            <h3>数据复盘从结果指标走向过程指标，团队协作效率提升</h3>
+            <p>当复盘不再只看成交数字，内容完播、互动结构与人群流转等过程数据的重要性逐步上升。优蜜mcn在项目复盘中加入了更细的观察维度，帮助品牌和达人共同找到可优化的具体环节。</p>
+          </div>
+        </li>
+      </ul>
+
+      <p class="empty-tip" id="newsEmpty">没有找到与当前关键词匹配的动态，试试「直播」「选品」「达人」「复盘」等词。</p>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section class="section section-alt" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于优蜜mcn，你可能想了解的几个问题</h2>
+        <p>我们把合作咨询中出现频率较高的疑问整理如下，点击即可展开查看。</p>
+      </div>
+
+      <div class="faq">
+        <details open>
+          <summary>优蜜mcn主要服务哪些类型的客户？</summary>
+          <div class="faq-body">我们同时服务品牌方、商家与个人创作者。品牌方和商家可以围绕直播带货、短视频内容营销与账号代运营开展合作；个人创作者则可以通过达人招募通道了解签约与孵化支持。</div>
+        </details>
+        <details>
+          <summary>没有内容经验的个人可以申请加入达人孵化吗？</summary>
+          <div class="faq-body">可以。优蜜mcn的孵化流程会从定位梳理开始，帮助申请者明确内容方向，再逐步训练镜头表达与脚本能力。我们更看重持续投入的意愿与真实表达的特质，而非现有的粉丝数量。</div>
+        </details>
+        <details>
+          <summary>品牌合作从提出需求到实际投产大概需要多久？</summary>
+          <div class="faq-body">常规项目在确认需求与预算后的三个工作日内可完成初步方案与达人匹配建议，双方确认后进入签约与排期阶段。具体周期会受内容形式、拍摄安排与选品确认的影响。</div>
+        </details>
+        <details>
+          <summary>合作过程中如何查看数据与进展？</summary>
+          <div class="faq-body">每个项目都会配置专属对接人，并提供阶段性的数据看板与进度同步。内容上线后的表现数据、用户互动情况与转化路径都会在复盘中完整呈现。</div>
+        </details>
+        <details>
+          <summary>优蜜mcn是否支持短期或小规模试单？</summary>
+          <div class="faq-body">支持。我们理解品牌在初期需要小成本验证，可以围绕单一内容形式或小规模达人组合开展试投，再依据实际数据决定是否扩大合作范围。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CTA ============ -->
+  <section class="section">
+    <div class="wrap">
+      <div class="cta">
+        <h2>一起把内容做成长期价值</h2>
+        <p>无论你是希望找到合适创作者表达品牌的商家，还是想要认真经营自己内容账号的创作者，都可以先和优蜜mcn聊一聊。我们会给出具体建议，而不是一份泛泛的报价单。</p>
+        <div class="cta-actions">
+          <a class="btn btn-primary" href="#services">查看合作方式</a>
+          <button class="btn btn-ghost" type="button" id="copyLinkBtn">复制当前链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="#top" aria-label="优蜜mcn">
+          <span class="logo-mark" aria-hidden="true">优</span>
+          <span>优蜜mcn</span>
+        </a>
+        <p>优蜜mcn专注达人孵化、直播带货与短视频内容营销，用专业的内容方法连接创作者与品牌，让好内容被更多人看见。</p>
+      </div>
+      <div>
+        <h4>服务板块</h4>
+        <ul>
+          <li><a href="#services">达人孵化与签约</a></li>
+          <li><a href="#services">品牌直播带货</a></li>
+          <li><a href="#services">短视频内容营销</a></li>
+          <li><a href="#services">账号代运营与复盘</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>了解我们</h4>
+        <ul>
+          <li><a href="#about">机构实力</a></li>
+          <li><a href="#process">合作流程</a></li>
+          <li><a href="#creators">达人矩阵</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容观察</h4>
+        <ul>
+          <li><a href="#news">行业动态</a></li>
+          <li><a href="#news">选品与转化</a></li>
+          <li><a href="#news">达人成长路径</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 优蜜mcn · 内容驱动品牌增长</span>
+      <div class="footer-links">
+        <a href="#top">首页</a>
+        <a href="#services">核心服务</a>
+        <a href="#faq">常见问题</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button id="backTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "name": "优蜜mcn",
+      "url": "https://www.youmi-mcn.example/",
+      "description": "优蜜mcn是专注达人孵化、品牌直播带货与短视频内容营销的机构，提供主播招募、账号运营、选品供应链与投放服务。",
+      "sameAs": [
+        "https://www.youmi-mcn.example/about"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "name": "优蜜mcn官方网站",
+      "url": "https://www.youmi-mcn.example/",
+      "inLanguage": "zh-CN",
+      "description": "优蜜mcn官网，提供达人孵化、直播带货、短视频内容营销与账号代运营等服务信息。",
+      "publisher": {
+        "@type": "Organization",
+        "name": "优蜜mcn"
+      }
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 达人筛选取 */
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var creators = document.querySelectorAll('#creatorGrid .creator');
+  var creatorCount = document.getElementById('creatorCount');
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      var f = btn.getAttribute('data-filter');
+      var shown = 0;
+      creators.forEach(function(card){
+        var match = (f === 'all') || (card.getAttribute('data-cat') === f);
+        card.style.display = match ? '' : 'none';
+        if(match) shown++;
+      });
+      creatorCount.textContent = '当前显示 ' + shown + ' 位创作者';
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var base = parseInt(btn.getAttribute('data-likes'), 10);
+      var span = btn.querySelector('span');
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        span.textContent = base;
+      } else {
+        btn.setAttribute('aria-pressed','true');
+        span.textContent = base + 1;
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        btn.textContent = '☆ 收藏';
+      } else {
+        btn.setAttribute('aria-pressed','true');
+        btn.textContent = '★ 已收藏';
+      }
+    });
+  });
+
+  /* 搜索：过滤行业动态，并给出反馈 */
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  var newsSearch = document.getElementById('newsSearch');
+  var newsItems = Array.prototype.slice.call(document.querySelectorAll('#newsList .news-item'));
+  var newsEmpty = document.getElementById('newsEmpty');
+
+  function filterNews(keyword){
+    var kw = (keyword || '').trim().toLowerCase();
+    var shown = 0;
+    newsItems.forEach(function(item){
+      var text = item.textContent.toLowerCase();
+      var match = !kw || text.indexOf(kw) !== -1;
+      item.style.display = match ? '' : 'none';
+      if(match) shown++;
+    });
+    newsEmpty.classList.toggle('show', shown === 0);
+    return shown;
+  }
+
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var kw = searchInput.value.trim();
+    if(!kw){
+      showToast('请输入要搜索的关键词');
+      searchInput.focus();
+      return;
+    }
+    newsSearch.value = kw;
+    var n = filterNews(kw);
+    document.getElementById('news').scrollIntoView({behavior:'smooth', block:'start'});
+    showToast(n > 0 ? '已找到 ' + n + ' 条相关内容' : '未找到相关内容，可尝试其他关键词');
+  });
+
+  newsSearch.addEventListener('input', function(){
+    var kw = newsSearch.value;
+    filterNews(kw);
+    if(!kw.trim()){ newsEmpty.classList.remove('show'); }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){
+      toast.classList.remove('show');
+    }, 2200);
+  }
+
+  /* 复制链接 */
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，欢迎分享给需要的人');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  function onScroll(){
+    if(window.scrollY > 420){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮（简单滚动联动） */
+  var sections = ['services','creators','process','about','news','faq'];
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  function highlight(){
+    var pos = window.scrollY + 140;
+    var current = navLinks[0];
+    navLinks.forEach(function(link){
+      var id = link.getAttribute('href').slice(1);
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= pos){ current = link; }
+    });
+    navLinks.forEach(function(link){
+      link.classList.toggle('active', link === current);
+    });
+  }
+  window.addEventListener('scroll', highlight, {passive:true});
+  highlight();
+  if(sections.length === 0){ /* noop */ }
+})();
+</script>
+</body>
+</html>
